@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "token-bucket-tpm-rpm-limiter"
+version = "0.1.0"
+description = "Dual-dimension Token-Per-Minute (TPM) and Request-Per-Minute (RPM) token-bucket rate limiter with atomic pre-flight estimation and post-completion token reconciliation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+token-bucket-tpm-rpm-limiter = "token_bucket_tpm_rpm_limiter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["token_bucket_tpm_rpm_limiter*"]
